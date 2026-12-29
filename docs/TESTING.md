@@ -1,0 +1,5 @@
+# Verification
+
+The independent model oracle generates all 720 permutations of six identifiers, compares every ordered DOM/visual pair (518,400) with a stable adjacent-swap transformation and independent mismatch count, and compares all 8,640 bounded move choices to a splice oracle. Further tests cover linked lanes, boundaries, no-op, alignment, history limits, array copying, reset and malformed inputs.
+
+The Chromium fixture visits all canonical pages, verifies the authored illustration loads and then tests actual keyboard Tab to the first skip link and Enter to main. It measures real DOM and visual order separately using actual bounding positions, records six Tab visits plus one Shift+Tab revisit, performs visual-only reorder, verifies DOM order is unchanged, aligns DOM to visual and rechecks real Tab order. It exercises undo, align visual to DOM, independent DOM edit, local activation and Reset. All eight width/motion combinations (1280, 768, 390, 320 with standard and reduced motion) must pass, including no horizontal overflow, no external request, and the 404 route. Hosted success is not claimed until observed.
