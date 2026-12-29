@@ -1,0 +1,3 @@
+# Security and privacy
+
+Report vulnerabilities through private repository reporting when available; do not post credentials or personal material. The site uses only fixed sample identifiers and bounded in-memory permutations. Focus-event recording is explicit and limited to the six synthetic controls, capped at 24 visits, not keyboard interception or background tracking. No accounts, persistence, uploads, analytics, external scripts or services. An origin-restricted content security policy forbids objects, arbitrary form submission and external base changes. Workflow actions are pinned and tests check no outside requests. Maintain these privacy boundaries and avoid adapting this trace into a tracking mechanism.
