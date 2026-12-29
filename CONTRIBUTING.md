@@ -1,0 +1,3 @@
+# Contributing
+
+Provide a synthetic reorder sequence, current visual and DOM positions and actual versus expected focus-event results. Include exact native keyboard steps and regression assertions. Run model tests and the actual browser contract where available. Preserve real native focus, no positive tabindex, no manual Tab interception, explicit tracing, skip-link semantics, independent visual and DOM order, copied history arrays and original art. Do not add external site scraping, tracking, analytics or personal input. Report only observed verification and use the private security process if needed.
