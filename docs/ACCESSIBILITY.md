@@ -1,0 +1,5 @@
+# Accessibility methodology
+
+The native skip link is first in the site's Tab order and links to the main landmark with tabindex −1. Explicit labels identify each control, and native buttons remain keyboard-operable. The sample buttons retain their identity across order changes, and no positive tabindex or manual Tab interception is used. Their CSS visual sequence can intentionally disagree with the DOM order within a clearly labeled educational section, not a recommended production implementation.
+
+Each tile has a named visible native label and DOM/visual position labels. Independent receipts and a trace make the sequence observable without relying on colors. The trace start is an explicitly triggered programmatic focus placement; native Tab and Shift+Tab then continue without trapping. A live status announces reorder and reset outcomes. The trace is based on focus events, not a full assistive-technology transcript, and may include pointer focus. W3C explains that focus order must preserve meaning and operation, not necessarily match visual order. This isolated demo's model checks and browser fixture are not a WCAG conformance assessment.
