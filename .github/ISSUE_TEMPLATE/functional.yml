@@ -1,0 +1,13 @@
+name: Focus flow interface
+description: Report a native keyboard or layout discrepancy
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: Synthetic sample steps and expected focus result
+    validations:
+      required: true
+  - type: input
+    id: context
+    attributes:
+      label: Width, input method and motion
