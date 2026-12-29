@@ -1,0 +1,15 @@
+name: Sequence model discrepancy
+description: Report a synthetic permutation calculation issue
+body:
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Fixed sample order pair and expected receipt
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+    validations:
+      required: true
